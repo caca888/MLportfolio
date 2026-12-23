@@ -69,4 +69,4 @@ The code dates from November 2024 and uses the library versions from that time. 
 
 ## Author
 
-Song Lin · [LinkedIn](https://www.linkedin.com/in/song-lin-887590234/)
+Song Lin
